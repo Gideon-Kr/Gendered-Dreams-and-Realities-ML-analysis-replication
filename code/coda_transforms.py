@@ -116,7 +116,7 @@ shares (norm prevalence/rigidity, gap prevalence/intensity).
 #        Remarks   :
 """
 Run as:
-    python scripts/coda_transforms.py --project-dir C:/QDP_projects/GDR_Analysis_20261129
+    python scripts/coda_transforms.py --project-dir <project_dir>
 Output: outputs/coda/coda_transformed_<variant>.csv
         outputs/coda/coda_memo_ilr_<variant>.csv
         outputs/coda/coda_validation_pairs.csv

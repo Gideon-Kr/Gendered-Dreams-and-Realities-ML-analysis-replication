@@ -160,7 +160,7 @@ figure 10 (female vs male paired comparison per memo index).
 #        Remarks   :
 r"""
 Run as:
-    python scripts\memo_figures.py --project-dir C:\QDP_projects\GDR_Analysis_20261129
+    python scripts\memo_figures.py --project-dir <project_dir>
 Optional inputs (place in the project input_data directory, referenced in
 config/specific_config/memo_figures_specific.json):
     - community_master_table.csv : memo index table (pooled AND per-gender

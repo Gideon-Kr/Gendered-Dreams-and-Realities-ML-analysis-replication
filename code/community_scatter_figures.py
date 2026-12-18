@@ -107,7 +107,7 @@ figures, per-panel Spearman annotations.
 #        Remarks   :
 r"""
 Run as:
-    python scripts\community_scatter_figures.py --project-dir C:\QDP_projects\GDR_Analysis_20261129
+    python scripts\community_scatter_figures.py --project-dir <project_dir>
 Writes: <project>\Documentation\Results\figures\figC01..figC13 (.png)
 Requires: pandas, numpy, matplotlib, scipy (qdpenv).
 """

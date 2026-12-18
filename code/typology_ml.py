@@ -146,7 +146,7 @@ importance.
 #        Remarks   :
 r"""
 Run as:
-    python scripts\typology_ml.py --project-dir C:\QDP_projects\GDR_Analysis_20261129
+    python scripts\typology_ml.py --project-dir <project_dir>
 Output dir: outputs/typology_ml
 The typology feature frames are the Step A analysis table's numeric columns
 (pooled) and the per-gender index columns (gender frames, build_memo_indices

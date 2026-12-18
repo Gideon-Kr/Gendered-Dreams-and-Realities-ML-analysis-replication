@@ -181,7 +181,7 @@ mismatched EB weight.
 #        Remarks   :
 r"""
 Run as:
-    python scripts\build_memo_indices.py --project-dir C:\QDP_projects\GDR_Analysis_20261129
+    python scripts\build_memo_indices.py --project-dir <project_dir>
 Output: outputs/memo_indices/community_master_table.csv (+ _inclusive variant)
        outputs/memo_indices/gender_support_review.csv (+ _inclusive variant)
        outputs/memo_indices/community_master_table_floor<n>.csv for every
