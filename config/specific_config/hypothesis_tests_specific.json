@@ -1,0 +1,87 @@
+{
+  "directories": {"output_subdir": "outputs/hypothesis_tests"},
+  "file_names": {},
+  "paths": {
+    "step_a_output_dir": "outputs/master_table",
+    "memo_indices_master": "outputs/memo_indices/community_master_table.csv",
+    "memo_indices_master_by_variant": {
+      "inclusive": "outputs/memo_indices/community_master_table_inclusive.csv",
+      "floor5": "outputs/memo_indices/community_master_table_floor5.csv"
+    },
+    "master_variant_map": {
+      "floor5": "conservative"
+    },
+    "coda_transformed_by_variant": {
+      "conservative": "outputs/coda/coda_transformed_conservative.csv",
+      "inclusive": "outputs/coda/coda_transformed_inclusive.csv",
+      "floor5": "outputs/coda/coda_transformed_conservative.csv"
+    }
+  },
+  "data_file_info": {
+    "memo_indices_master": "memo index table with per-gender indices and female-minus-male gender-difference columns (build_memo_indices v1.3.0+), merged for the H6 series",
+    "memo_indices_master_by_variant": "per-variant memo index table (v0.2.1 dual track, v0.2.2 floor5 support-floor sensitivity); fallback to memo_indices_master",
+    "master_variant_map": "coverage variant -> Step A master-table coverage to reuse (v0.2.2): the floor5 track is conservative coverage with the floor-5 memo indices (RQ4 support-floor sensitivity)",
+    "coda_transformed_by_variant": "coda_transforms v1.2.0 output per coverage variant, carrying the ilr_asp_* coordinates for the H7 per-type ASP tests; floor5 reuses the conservative file (conservative Step A coverage); fallback to paths.coda_transformed"
+  },
+  "run_time_config": {
+    "coverage_variant": "conservative",
+    "coverage_variants": ["conservative", "inclusive", "floor5"],
+    "correlation_method": "spearman",
+    "seed": 42, "n_bootstrap": 5000,
+    "x_col": "lopez_gender_climate",
+    "country_fixed_effects": true,
+    "context_controls": ["lopez_opportunity", "lopez_connectivity"],
+    "tests": {
+      "H1_asp_beyond_female": {"y": "asp_beyond_female", "gender": "all"},
+      "H1_asp_beyond_male": {"y": "asp_beyond_male", "gender": "all"},
+      "H2_alignment": {"y": "asp_alignment", "gender": "all"},
+      "H3_gap_severity_female": {"y": "gap_mean_eb_female", "gender": "all"},
+      "H3_gap_severity_male": {"y": "gap_mean_eb_male", "gender": "all"},
+      "H3_gap_likelihood_female": {"y": "gap_any_arm2_female", "gender": "all"},
+      "H3_gap_likelihood_male": {"y": "gap_any_arm2_male", "gender": "all"},
+      "H4_gap_gender_difference": {"y": "gap_gender_difference", "gender": "all"},
+      "H5_perceived_norms_female": {"y": "mediator_female_eb", "gender": "all"},
+      "H5_perceived_norms_male": {"y": "mediator_male_eb", "gender": "all"},
+      "H6_egalitarian_share_gender_difference": {"y": "egalitarian_share_gender_difference", "gender": "all"},
+      "H6_restrictive_share_gender_difference": {"y": "restrictive_share_gender_difference", "gender": "all"},
+      "H6_aspiration_share_gender_difference": {"y": "aspiration_share_gender_difference", "gender": "all"},
+      "H6_gap_severity_gender_difference": {"y": "mean_gap_severity_gender_difference", "gender": "all"},
+      "H6_gap_wide_share_gender_difference": {"y": "wide_gap_share_gender_difference", "gender": "all"},
+      "H6_endorsement_gender_difference": {"y": "norm_endorsement_gender_difference", "gender": "all"},
+      "H7_asp_ilr_female_0": {"y": "ilr_asp_female_0", "gender": "female"},
+      "H7_asp_ilr_female_1": {"y": "ilr_asp_female_1", "gender": "female"},
+      "H7_asp_ilr_female_2": {"y": "ilr_asp_female_2", "gender": "female"},
+      "H7_asp_ilr_female_3": {"y": "ilr_asp_female_3", "gender": "female"},
+      "H7_asp_ilr_female_4": {"y": "ilr_asp_female_4", "gender": "female"},
+      "H7_asp_ilr_male_0": {"y": "ilr_asp_male_0", "gender": "male"},
+      "H7_asp_ilr_male_1": {"y": "ilr_asp_male_1", "gender": "male"},
+      "H7_asp_ilr_male_2": {"y": "ilr_asp_male_2", "gender": "male"},
+      "H7_asp_ilr_male_3": {"y": "ilr_asp_male_3", "gender": "male"},
+      "H7_asp_ilr_male_4": {"y": "ilr_asp_male_4", "gender": "male"},
+      "H8_norm_prevalence_female": {"y": "norm_prevalence_female", "gender": "female"},
+      "H8_norm_prevalence_male": {"y": "norm_prevalence_male", "gender": "male"},
+      "H8_norm_prevalence_gender_difference": {"y": "norm_prevalence_gender_difference", "gender": "all"},
+      "H8_norm_rigidity_female": {"y": "norm_rigidity_female", "gender": "female"},
+      "H8_norm_rigidity_male": {"y": "norm_rigidity_male", "gender": "male"},
+      "H8_norm_rigidity_gender_difference": {"y": "norm_rigidity_gender_difference", "gender": "all"},
+      "H9_gap_prevalence_female": {"y": "gap_prevalence_female", "gender": "female"},
+      "H9_gap_prevalence_male": {"y": "gap_prevalence_male", "gender": "male"},
+      "H9_gap_prevalence_gender_difference": {"y": "gap_prevalence_gender_difference", "gender": "all"},
+      "H9_gap_intensity_female": {"y": "gap_intensity_female", "gender": "female"},
+      "H9_gap_intensity_male": {"y": "gap_intensity_male", "gender": "male"},
+      "H9_gap_intensity_gender_difference": {"y": "gap_intensity_gender_difference", "gender": "all"}
+    },
+    "paired_tests": {
+      "P1_egalitarian_share": {"index": "shrunk_egalitarian_share"},
+      "P1_restrictive_share": {"index": "shrunk_restrictive_share"},
+      "P1_aspiration_share": {"index": "shrunk_aspiration_share"},
+      "P1_wide_gap_share": {"index": "wide_gap_share"},
+      "P1_mean_gap_severity": {"index": "mean_gap_severity"},
+      "P1_norm_endorsement": {"index": "norm_endorsement"},
+      "P1_norm_prevalence": {"index": "norm_prevalence"},
+      "P1_norm_rigidity": {"index": "norm_rigidity"},
+      "P1_gap_prevalence": {"index": "gap_prevalence"},
+      "P1_gap_intensity": {"index": "gap_intensity"}
+    }
+  }
+}

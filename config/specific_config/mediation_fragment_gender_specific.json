@@ -1,0 +1,28 @@
+{
+  "directories": {"output_subdir": "outputs/mediation_fragment_gender"},
+  "file_names": {},
+  "paths": {
+    "step_a_output_dir": "outputs/master_table",
+    "flat_inference": "input_data/conservative_flat_inference_results.csv",
+    "pooled_reference": "outputs/mediation/fragment_level_bpath.csv"
+  },
+  "data_file_info": {
+    "flat_inference": "flat classified fragments; same input as the mediation.py fragment-level b-path arm, gender and provenance columns included",
+    "pooled_reference": "published pooled fragment-level b-path results; used only for the built-in replication check"
+  },
+  "run_time_config": {
+    "coverage_variant": "conservative",
+    "x_col": "lopez_gender_climate",
+    "fragment_level_mediator": "mediator_female_eb",
+    "fragment_asp_prefix": "occupational aspirations",
+    "fragment_gap_prefix": "aspiration-attainment gap",
+    "fragment_wide_gap_marker": "wide gap",
+    "gender_col": "gender",
+    "provenance_col": "provenance",
+    "gender_value_map": {"female": "female", "f": "female", "male": "male", "m": "male"},
+    "fragment_support_floor": 5,
+    "fragment_level_mediator_by_stratum": {},
+    "use_provenance_gender_fallback": false,
+    "min_clusters": 10
+  }
+}

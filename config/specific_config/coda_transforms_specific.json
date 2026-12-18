@@ -1,0 +1,46 @@
+{
+  "directories": {"output_subdir": "outputs/coda"},
+  "file_names": {},
+  "paths": {
+    "master_table_dir": "outputs/master_table",
+    "memo_indices_master": "outputs/memo_indices/community_master_table.csv",
+    "memo_indices_master_by_variant": {
+      "conservative": "outputs/memo_indices/community_master_table.csv",
+      "inclusive": "outputs/memo_indices/community_master_table_inclusive.csv",
+      "floor5": "outputs/memo_indices/community_master_table_floor5.csv"
+    },
+    "master_variant_map": {
+      "floor5": "conservative"
+    }
+  },
+  "data_file_info": {
+    "master_table_dir": "Step A community analysis output per coverage variant",
+    "memo_indices_master": "memo index table (build_memo_indices v1.3.0+) carrying the stance shares for the pre-registered ILR validation pairs (plan section 3, RQ1)",
+    "memo_indices_master_by_variant": "per-variant memo index table (v1.2.0 coverage multi-track): each variant reads its own memo table for the stance composition and the binary share companions",
+    "master_variant_map": "coverage variant -> Step A master-table coverage to reuse (v1.2.0): the floor5 track reuses the conservative Step A master table and reads the floor-5 memo table"
+  },
+  "run_time_config": {
+    "coverage_variant": "conservative",
+    "coverage_variants": ["conservative", "inclusive", "floor5"],
+    "zero_replacement_value": 0.01,
+    "min_complete_components": 2,
+    "auto_group_prefixes": [],
+    "composition_groups": {
+      "asp_female": ["asp_female_asp_non", "asp_female_asp_trad", "asp_female_asp_mod", "asp_female_asp_col", "asp_female_asp_buss", "asp_female_asp_unsp"],
+      "asp_male": ["asp_male_asp_non", "asp_male_asp_trad", "asp_male_asp_mod", "asp_male_asp_col", "asp_male_asp_buss", "asp_male_asp_unsp"]
+    },
+    "stance_groups": {
+      "all": ["shrunk_egalitarian_share", "shrunk_restrictive_share"],
+      "female": ["shrunk_egalitarian_share_female", "shrunk_restrictive_share_female"],
+      "male": ["shrunk_egalitarian_share_male", "shrunk_restrictive_share_male"]
+    },
+    "binary_share_groups": {
+      "norm_prevalence": ["norm_prevalence", "norm_prevalence_female", "norm_prevalence_male"],
+      "norm_rigidity": ["norm_rigidity", "norm_rigidity_female", "norm_rigidity_male"],
+      "gap_prevalence": ["gap_prevalence", "gap_prevalence_female", "gap_prevalence_male"],
+      "gap_intensity": ["gap_intensity", "gap_intensity_female", "gap_intensity_male"]
+    },
+    "validation_x": "lopez_gender_climate",
+    "validation_method": "spearman"
+  }
+}

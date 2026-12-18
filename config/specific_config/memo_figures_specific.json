@@ -1,0 +1,57 @@
+{
+  "directories": {"output_subdir": "outputs/memo_figures"},
+  "file_names": {},
+  "paths": {
+    "flat_inference": "input_data/conservative_flat_inference_results.csv",
+    "memo_indices_master": "outputs/memo_indices/community_master_table.csv",
+    "lopez_official_scores": "input_data/lopez_official_scores.csv",
+    "lopez_reproduced_pcs": "input_data/lopez_community_pcs.csv",
+    "mediation_results": "outputs/mediation/mediation_results.json"
+  },
+  "data_file_info": {
+    "memo_indices_master": "memo index table (pooled AND per-gender shrunk shares, gap indices, endorsement, consensus, flux, and the v1.4.0 expert constructs norm prevalence/rigidity and gap prevalence/intensity)",
+    "lopez_official_scores": "official Lopez & Frelat (2022) PC scores transcribed from the PLoS ONE paper",
+    "mediation_results": "mediation pipeline output (fig 09, v1.3.0): community-level a/b/c-prime arms per gender plus fragment-level arms with bootstrap CIs (run mediation.py first)"
+  },
+  "run_time_config": {
+    "coverage_variant": "conservative",
+    "dpi": 160,
+    "default_fig_width": 9.0,
+    "default_fig_height": 4.5,
+    "exclude_communities": ["IN10"],
+    "country_colors": {
+      "Bangladesh": "#1f77b4", "India": "#e07b39", "Pakistan": "#2ca02c",
+      "Ethiopia": "#d62728", "Nepal": "#9467bd", "Uzbekistan": "#17becf"
+    },
+    "endorsement_weights": {"confirming": 1.0, "nuancing": 0.5, "opposing": -1.0},
+    "endorsement_indicator_prefix": "Perceptions of gender norms",
+    "endorsement_exclude_indicator_suffix": "gender equality",
+    "gender_column": "gender",
+    "gender_values": ["female", "male"],
+    "correlation_method": "spearman",
+    "sign_flip_warning_threshold": -0.3,
+    "gender_comparison_indices": [
+      {"label": "Egalitarian share", "column": "shrunk_egalitarian_share"},
+      {"label": "Restrictiveness share", "column": "shrunk_restrictive_share"},
+      {"label": "Aspiration share", "column": "shrunk_aspiration_share"},
+      {"label": "Wide-gap share", "column": "wide_gap_share"},
+      {"label": "Mean gap severity", "column": "mean_gap_severity"},
+      {"label": "Norm endorsement", "column": "norm_endorsement"},
+      {"label": "Norm prevalence", "column": "norm_prevalence"},
+      {"label": "Norm rigidity", "column": "norm_rigidity"},
+      {"label": "Gap prevalence", "column": "gap_prevalence"},
+      {"label": "Gap intensity", "column": "gap_intensity"}
+    ],
+    "figures": [
+      {"number": "02", "name": "community_indices", "function": "community_indices"},
+      {"number": "03", "name": "norm_consensus_by_community", "function": "norm_consensus"},
+      {"number": "04", "name": "norm_flux_by_community", "function": "norm_flux"},
+      {"number": "05", "name": "indicator_cooccurrence_network", "function": "cooccurrence_network"},
+      {"number": "06", "name": "community_correlation_heatmap", "function": "correlation_heatmap"},
+      {"number": "07", "name": "norm_endorsement_vs_gap", "function": "norm_endorsement_vs_gap"},
+      {"number": "08", "name": "lopez_official_validation", "function": "lopez_official_validation"},
+      {"number": "09", "name": "mediation_path_diagram", "function": "mediation_path_diagram"},
+      {"number": "10", "name": "gender_comparison", "function": "gender_comparison"}
+    ]
+  }
+}

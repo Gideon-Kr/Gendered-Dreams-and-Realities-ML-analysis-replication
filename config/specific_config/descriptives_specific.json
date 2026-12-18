@@ -1,0 +1,9 @@
+{
+  "directories": {"output_subdir": "outputs/descriptives"},
+  "file_names": {},
+  "paths": {"step_a_output_dir": "outputs/master_table"},
+  "data_file_info": {},
+  "run_time_config": {"coverage_variant": "conservative", "quote_min_length": 15,
+    "quotes_per_cell": 1, "respondent_rotation": true,
+    "region_order": ["South Asia", "Central Asia", "North Africa", "West Africa", "East and Southern Africa"]}
+}

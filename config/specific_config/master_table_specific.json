@@ -1,0 +1,57 @@
+{
+  "directories": {"output_subdir": "outputs/master_table"},
+  "file_names": {},
+  "paths": {
+    "inference_results": {
+      "conservative": "input_data/conservative_flat_inference_results.csv",
+      "inclusive": "input_data/inclusive_flat_inference_results.csv"
+    },
+    "lopez_official_scores": "input_data/lopez_official_scores.csv",
+    "validation_metrics": "input_data/validation_R6_ARM12_stepdiff/indicator_f1.csv"
+  },
+  "data_file_info": {
+    "lopez_official_scores": "official Lopez & Frelat (2022) PC scores transcribed from the PLoS ONE paper; adopted gender climate x + opportunity/connectivity context controls (draft paper sections 4.1.1/4.1.4, plan v2.0.1)",
+    "validation_metrics": "per-indicator validation F1 from the ARM12 step-diff validation run (input_data/validation_R6_ARM12_stepdiff): step3 f1_macro = classification-within-indicator reliability (the 'f1' column consumed here), f1_weighted and the step2 evidence-type f1_macro carried alongside; enables plan section 0a indicator_reliability.csv with the 0.70 low-reliability flag"
+  },
+  "run_time_config": {
+    "coverage_variants": ["conservative", "inclusive"],
+    "survey_only": false,
+    "minimum_fragment_floor": 10,
+    "minimum_gender_support": 5,
+    "evidence_type_arm": true,
+    "reliability_f1_threshold": 0.70,
+    "nuancing_weight": 0.5,
+    "eb_prior_grouping": "country",
+    "gap_classifiers": {"no gap": 0.0, "no discrepancy": 0.0, "small gap": 1.0, "wide gap": 2.0},
+    "restrictive_prefixes": ["confirming"],
+    "egalitarian_prefixes": ["opposing"],
+    "nuancing_prefixes": ["nuancing"],
+    "gender_equality_prefixes": {"in favour": 1.0, "not in favour": -1.0},
+    "indicator_family_rules": {
+      "norms": "perceptions of gender norms",
+      "gap": "aspiration-attainment gap",
+      "aspirations": "occupational aspirations",
+      "gender_equality": "gender equality"
+    },
+    "indicator_overrides": {},
+    "classification_overrides": {},
+    "asp_category_map": {
+      "not having aspirations": "asp_non",
+      "traditional agriculture": "asp_trad",
+      "modern agriculture": "asp_mod",
+      "blue- or white-collar": "asp_col",
+      "business owner": "asp_buss",
+      "unspecified domain": "asp_unsp"
+    },
+    "beyond_asp_categories": ["asp_mod", "asp_col", "asp_buss", "asp_unsp"],
+    "traditional_asp_categories": ["asp_trad"],
+    "no_asp_categories": ["asp_non"],
+    "region_mapping": {
+      "South Asia": ["Bangladesh", "India", "Nepal", "Pakistan"],
+      "Central Asia": ["Uzbekistan"],
+      "North Africa": ["Morocco"],
+      "West Africa": ["Nigeria"],
+      "East and Southern Africa": ["Ethiopia", "Malawi", "Tanzania", "Zimbabwe"]
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "directories": {"output_subdir": "outputs/memo_indices"},
+  "file_names": {},
+  "paths": {
+    "inference_results": {
+      "conservative": "input_data/conservative_flat_inference_results.csv",
+      "inclusive": "input_data/inclusive_flat_inference_results.csv"
+    }
+  },
+  "data_file_info": {
+    "inference_results": "flat classified fragments per coverage variant (same inputs as master_table.py)"
+  },
+  "run_time_config": {
+    "nuancing_weight": 0.5,
+    "restrictive_prefixes": ["confirming"],
+    "egalitarian_prefixes": ["opposing"],
+    "nuancing_prefixes": ["nuancing"],
+    "indicator_family_rules": {
+      "norms": "perceptions of gender norms",
+      "gap": "aspiration-attainment gap",
+      "aspirations": "occupational aspirations",
+      "gender_equality": "gender equality"
+    },
+    "gap_classifiers": {"no gap": 0.0, "no discrepancy": 0.0, "small gap": 1.0, "wide gap": 2.0},
+    "eb_prior_strength": 10.0,
+    "context_id_column": "context_id",
+    "consensus_min_group": 5,
+    "flux_min_group": 5,
+    "flux_method": "regex",
+    "injunctive_regex": "\\bshould\\b|\\bmust\\b",
+    "descriptive_regex": "\\bdo\\b|\\bis\\b|are",
+    "descriptive_context_types": ["vignette", "context", "descriptive"],
+    "injunctive_context_types": ["injunctive", "prescriptive", "norm"],
+    "gender_column": "gender",
+    "gender_values": ["female", "male"],
+    "minimum_gender_support": 3,
+    "additional_support_floors": [5],
+    "conditional_min_support": 2,
+    "endorsement_weights": {"confirming": 1.0, "nuancing": 0.5, "opposing": -1.0},
+    "endorsement_indicator_prefix": "Perceptions of gender norms",
+    "endorsement_exclude_indicator_suffix": "gender equality",
+    "seed": 42
+  }
+}
