@@ -75,6 +75,12 @@ Step 6 reads the fragment-arm output of step 5 and verifies it with a built-in r
 - Multiplicity control: Benjamini-Hochberg FDR is applied across the full per-variant test grid; the q-values reported in the paper are grid-wide, not within-table.
 - `memo_figures.py` and `community_scatter_figures.py` each produce a full figure suite; only the figures cited in the paper and OSM 10 are part of the reported record (see MANIFEST.md). The calibration figure in the memo suite reads classification-stage agreement tables that ship with the classification deposit (OSM 7), not with this package.
 - All scripts carry version headers with change logs; the versions in this package are the exact versions that produced the reported results.
+## Citation
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25415914.svg)](https://doi.org/10.5281/zenodo.25415914)
+
+Release v1.0.0 of this repository, which accompanies the paper's online supplementary material, is archived on Zenodo with DOI [10.5281/zenodo.25415914](https://doi.org/10.5281/zenodo.25415914). If you use this code, please cite it as specified in the [CITATION.cff](CITATION.cff) file, and cite the accompanying paper.
+
 ## License
 
 This repository (analysis code and configuration files) is licensed under the MIT License; see the [LICENSE](LICENSE) file. Copyright (c) 2026 Gideon Kruseman (Kruseman Foresight and Metrics Consultancy) and the International Food Policy Research Institute (IFPRI).
