@@ -43,7 +43,7 @@ Python 3.10 or later with: pandas, numpy, scipy, statsmodels, scikit-learn, matp
 Place the following in `<project>/input_data/` (exact file names are set in the specific configs):
 
 1. the ML-classified fragment dataset, conservative and inclusive coverage variants (flat inference results; the input of every downstream analysis);
-2. the official Lopez and Frelat (2022) community scores: gender climate, opportunity, connectivity;
+2. the official community scores of Lopez, Frelat and Badstue (2022, *PLOS ONE* 17(3): e0263771) - gender climate, opportunity, connectivity - deposited at Zenodo, DOI 10.5281/zenodo.4395535;
 3. the indicator context file.
 
 ## How to run
@@ -75,3 +75,8 @@ Step 6 reads the fragment-arm output of step 5 and verifies it with a built-in r
 - Multiplicity control: Benjamini-Hochberg FDR is applied across the full per-variant test grid; the q-values reported in the paper are grid-wide, not within-table.
 - `memo_figures.py` and `community_scatter_figures.py` each produce a full figure suite; only the figures cited in the paper and OSM 10 are part of the reported record (see MANIFEST.md). The calibration figure in the memo suite reads classification-stage agreement tables that ship with the classification deposit (OSM 7), not with this package.
 - All scripts carry version headers with change logs; the versions in this package are the exact versions that produced the reported results.
+## License
+
+This repository (analysis code and configuration files) is licensed under the MIT License; see the [LICENSE](LICENSE) file. Copyright (c) 2026 Gideon Kruseman (Kruseman Foresight and Metrics Consultancy) and the International Food Policy Research Institute (IFPRI).
+
+The input data required by this package (see Inputs above) is not included in the repository and remains governed by the terms and citation requirements of its own deposits.
