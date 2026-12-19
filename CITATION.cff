@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: >-
+  If you use this code, please cite it using the metadata from this
+  file, and cite the accompanying paper listed under preferred-citation.
+title: 'Replication code for the machine-learning analysis strand of the
+  Gendered Dreams and Realities study'
+authors:
+  - family-names: Kruseman
+    given-names: Gideon
+    orcid: https://orcid.org/0000-0002-3392-4176
+    email: info@gkruseman.nl
+version: 1.0.0
+date-released: '2026-12-19'
+license: MIT
+repository-code: 'https://github.com/Gideon-Kr/Gendered-Dreams-and-Realities-ML-analysis-replication'
+abstract: >-
+  Replication code and configuration files for the machine-learning
+  analysis strand of the paper 'Gendered Dreams and Realities: A Machine
+  Learning Analysis of Qualitative Data on Community Gender Climate and
+  Youth Aspirations' (Lecoutere, Kruseman, Muchiri and Singaraju,
+  forthcoming in the Journal of Development Studies). The package
+  reproduces the community-level indices, the hypothesis tests, the
+  external validation against the official community scores, the
+  pattern-detection exercises, the robustness checks and the reported
+  figures.
+keywords:
+  - replication
+  - machine learning
+  - qualitative data analysis
+  - gender norms
+  - GENNOVATE
+type: software
+preferred-citation:
+  type: article
+  title: 'Gendered Dreams and Realities: A Machine Learning Analysis of
+    Qualitative Data on Community Gender Climate and Youth Aspirations'
+  authors:
+    - family-names: Lecoutere
+      given-names: Els
+    - family-names: Kruseman
+      given-names: Gideon
+    - family-names: Muchiri
+      given-names: Caroline
+    - family-names: Singaraju
+      given-names: Niyati
+  journal: 'Journal of Development Studies (forthcoming)'
